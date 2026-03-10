@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Smart Movie Ticket Reservation System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--text-dim);
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 80px;
+        }
+
+        .feature-item {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+            background: rgba(17, 34, 64, 0.9);
+        }
+
+        .feature-item i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .about-section {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">SMART<span>TICKETS</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="booking.html">Book Tickets</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 150px; padding-bottom: 100px;">
+        <div class="about-section">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">About the <span>System</span></h2>
+                <h3>Redefining Your Cinema Experience</h3>
+                <p>The Smart Movie Ticket Reservation System is designed to provide a hassle-free and efficient way for
+                    movie enthusiasts to book their favorite shows. Our goal is to bring the cinema closer to you,
+                    allowing you to secure your seats from the comfort of your home.</p>
+                <p>We believe that technology should simplify life. By eliminating long physical queues and providing
+                    real-time updates on seat availability, we ensure that your only focus is enjoying the movie.</p>
+                <p>Built with a focus on user experience, responsiveness, and speed, this system serves as a showcase of
+                    modern web development tailored for the entertainment industry.</p>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1517604401119-2b01053c6cd7?q=80&w=2070&auto=format&fit=crop"
+                    alt="Cinema" class="about-img">
+            </div>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-item">
+                <h3>Instantly Book</h3>
+                <p>Skip the lines and book your tickets in seconds with our optimized checkout flow.</p>
+            </div>
+            <div class="feature-item">
+                <h3>Seat Selection</h3>
+                <p>Choose your preferred spot with our interactive and visual seat map.</p>
+            </div>
+            <div class="feature-item">
+                <h3>Real-time Updates</h3>
+                <p>Stay informed with instant booking confirmations and live availability.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-content">
+                <a href="index.html" class="logo">SMART<span>TICKETS</span></a>
+                <p>&copy; 2026 Smart Movie Ticket Reservation System. Built for Demo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

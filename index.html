@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Movie Ticket Reservation System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Hero Section Specific Styles */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(2, 12, 27, 0.7), rgba(2, 12, 27, 0.7)), url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            color: var(--white);
+            margin-bottom: 20px;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            color: var(--text-dim);
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .featured-section {
+            padding: 100px 0;
+        }
+
+        .about-brief {
+            background: var(--card-bg);
+            padding: 60px;
+            border-radius: 20px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .about-brief h2 {
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .about-brief p {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">SMART<span>TICKETS</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="booking.html">Book Tickets</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="fade-in">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Smart Movie Ticket <br><span>Reservation System</span></h1>
+                    <p>Experience cinema like never before. Book your favorite movies instantly with our seamless
+                        reservation system.</p>
+                    <div class="hero-btns">
+                        <a href="movies.html" class="btn btn-primary">Explore Movies</a>
+                        <a href="about.html" class="btn btn-outline" style="margin-left: 15px;">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-section container">
+            <h2 class="section-title">Featured <span>Movies</span></h2>
+            <div class="movie-grid" id="featured-movies">
+                <!-- Movie cards will be loaded via JS or hardcoded for static demo -->
+                <div class="movie-card">
+                    <img src="images/movie_poster_1.png" alt="Cyber Storm" class="movie-img">
+                    <div class="movie-info">
+                        <h3 class="movie-title">Cyber Storm</h3>
+                        <div class="movie-meta">
+                            <span>Action / Sci-Fi</span>
+                            <span class="rating">★ 8.5</span>
+                        </div>
+                        <a href="booking.html?movie=Cyber Storm" class="btn btn-primary"
+                            style="width: 100%; text-align: center;">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="images/movie_poster_2.png" alt="Intergalactic Odyssey" class="movie-img">
+                    <div class="movie-info">
+                        <h3 class="movie-title">Intergalactic Odyssey</h3>
+                        <div class="movie-meta">
+                            <span>Adventure / Sci-Fi</span>
+                            <span class="rating">★ 9.2</span>
+                        </div>
+                        <a href="booking.html?movie=Intergalactic Odyssey" class="btn btn-primary"
+                            style="width: 100%; text-align: center;">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="images/movie_poster_3.png" alt="Ethereal Whispers" class="movie-img">
+                    <div class="movie-info">
+                        <h3 class="movie-title">Ethereal Whispers</h3>
+                        <div class="movie-meta">
+                            <span>Romance / Drama</span>
+                            <span class="rating">★ 7.8</span>
+                        </div>
+                        <a href="booking.html?movie=Ethereal Whispers" class="btn btn-primary"
+                            style="width: 100%; text-align: center;">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-brief">
+                <h2>Why Choose Us?</h2>
+                <p>Our Smart Movie Ticket Reservation System eliminates the hassle of long queues. With real-time seat
+                    availability and instant confirmation, we provide the ultimate convenience for movie lovers. Modern,
+                    fast, and reliable.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-content">
+                <a href="index.html" class="logo">SMART<span>TICKETS</span></a>
+                <p>&copy; 2026 Smart Movie Ticket Reservation System. Built for Demo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
